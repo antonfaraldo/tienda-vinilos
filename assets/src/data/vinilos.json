@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "titulo": "Siempre",
+    "artista": "Agorazein",
+    "precio": 34.99,
+    "descripcion": "Álbum de culto del colectivo madrileño integrado por C. Tangana, Sticky M.A., Jerv.agz, Fabianni e I-Ace. Sonido atmosférico, R&B nocturno y letras generacionales.",
+    "anho": 2016,
+    "genero": "Hip Hop / R&B Alternativo",
+    "formato": "Doble LP 180g - 33 RPM",
+    "sello": "Agorazein",
+    "imagenKey": "vinilo1"
+  },
+  {
+    "id": "2",
+    "titulo": "Maracucho Bueno Muere Chiquito",
+    "artista": "Cruz Cafuné",
+    "precio": 32.50,
+    "descripcion": "Primer álbum de estudio del artista tinerfeño, donde mezcla ritmos isleños, R&B, trap y raíces canarias con una narrativa muy personal.",
+    "anho": 2018,
+    "genero": "R&B / Urbano Canario",
+    "formato": "Doble LP Edición Especial - 33 RPM",
+    "sello": "MÉCÈN Ent.",
+    "imagenKey": "vinilo2"
+  },
+  {
+    "id": "3",
+    "titulo": "BBO",
+    "artista": "Hoke",
+    "precio": 36.00,
+    "descripcion": "Obra maestra del rap contemporáneo español junto a Louis Amoeba. Barras afiladas, samples clásicos y colaboraciones históricas de la escena.",
+    "anho": 2022,
+    "genero": "Rap / Boom Bap",
+    "formato": "LP 180g - 33 RPM",
+    "sello": "Independiente",
+    "imagenKey": "vinilo3"
+  },
+  {
+    "id": "4",
+    "titulo": "El Madrileño",
+    "artista": "C. Tangana",
+    "precio": 38.90,
+    "descripcion": "Disco histórico que fusiona la música tradicional española, flamenco, rumba, bolero y folclore latinoamericano con producción vanguardista.",
+    "anho": 2021,
+    "genero": "Pop Español / Flamenco / Folclore",
+    "formato": "Doble LP Gatefold - 33 RPM",
+    "sello": "Sony Music Spain",
+    "imagenKey": "vinilo4"
+  },
+  {
+    "id": "5",
+    "titulo": "El Círculo",
+    "artista": "Kase.O",
+    "precio": 35.50,
+    "descripcion": "Segundo álbum en solitario del maestro zaragozano Javier Ibarra. Un viaje introspectivo y técnico considerado uno de los pilares del rap en español.",
+    "anho": 2016,
+    "genero": "Hip Hop / Rap",
+    "formato": "Doble LP + CD - 33 RPM",
+    "sello": "Rap Solo / Boa Música",
+    "imagenKey": "vinilo5"
+  },
+  {
+    "id": "6",
+    "titulo": "El Hombre Hace Planes, Dios Se Ríe",
+    "artista": "Dano",
+    "precio": 37.00,
+    "descripcion": "Trabajo cinematográfico de Dano como rapero y productor, cargado de referencias visuales, soul sampleado y estética de los años noventa.",
+    "anho": 2023,
+    "genero": "Rap / Underground",
+    "formato": "Doble LP Coleccionista - 33 RPM",
+    "sello": "Ziontifik",
+    "imagenKey": "vinilo6"
+  },
+  {
+    "id": "7",
+    "titulo": "Me Muevo con Dios",
+    "artista": "Cruz Cafuné",
+    "precio": 34.00,
+    "descripcion": "Tercer álbum largo del artista canario con producción de primer nivel internacional y letras centradas en la ambición, el hogar y la fe.",
+    "anho": 2023,
+    "genero": "Hip Hop / R&B",
+    "formato": "Doble LP - 33 RPM",
+    "sello": "MÉCÈN Ent.",
+    "imagenKey": "vinilo2"
+  },
+  {
+    "id": "8",
+    "titulo": "Tres Creces",
+    "artista": "Hoke & Ébano",
+    "precio": 33.50,
+    "descripcion": "Proyecto conjunto de dos de los letristas más técnicos de Valencia y Madrid sobre instrumentales crudas y elegantes.",
+    "anho": 2024,
+    "genero": "Rap / Hip Hop",
+    "formato": "LP Negro 180g - 33 RPM",
+    "sello": "Independiente",
+    "imagenKey": "vinilo3"
+  },
+  {
+    "id": "9",
+    "titulo": "Ídolo",
+    "artista": "C. Tangana",
+    "precio": 29.99,
+    "descripcion": "El álbum que marcó un antes y un después en el sonido urbano comercial en España con hits como Mala Mujer.",
+    "anho": 2017,
+    "genero": "Urbano / Trap / Pop",
+    "formato": "LP - 33 RPM",
+    "sello": "Sony Music Spain",
+    "imagenKey": "vinilo4"
+  },
+  {
+    "id": "10",
+    "titulo": "Istmo",
+    "artista": "Dano",
+    "precio": 34.50,
+    "descripcion": "Álbum clave dentro del colectivo Ziontifik con colaboraciones de Elio Toffana, Rels B y Edac Selectah.",
+    "anho": 2019,
+    "genero": "Hip Hop / Boom Bap",
+    "formato": "Doble LP Gatefold - 33 RPM",
+    "sello": "Ziontifik",
+    "imagenKey": "vinilo6"
+  }
+]
