@@ -81,11 +81,11 @@
     "genero": "Hip Hop / R&B",
     "formato": "Doble LP - 33 RPM",
     "sello": "MÉCÈN Ent.",
-    "imagenKey": "vinilo2"
+    "imagenKey": "vinilo7"
   },
   {
     "id": "8",
-    "titulo": "Tres Creces",
+    "titulo": "Tres Creus",
     "artista": "Hoke & Ébano",
     "precio": 33.50,
     "descripcion": "Proyecto conjunto de dos de los letristas más técnicos de Valencia y Madrid sobre instrumentales crudas y elegantes.",
@@ -93,7 +93,7 @@
     "genero": "Rap / Hip Hop",
     "formato": "LP Negro 180g - 33 RPM",
     "sello": "Independiente",
-    "imagenKey": "vinilo3"
+    "imagenKey": "vinilo8"
   },
   {
     "id": "9",
@@ -105,7 +105,7 @@
     "genero": "Urbano / Trap / Pop",
     "formato": "LP - 33 RPM",
     "sello": "Sony Music Spain",
-    "imagenKey": "vinilo4"
+    "imagenKey": "vinilo9"
   },
   {
     "id": "10",
@@ -117,6 +117,6 @@
     "genero": "Hip Hop / Boom Bap",
     "formato": "Doble LP Gatefold - 33 RPM",
     "sello": "Ziontifik",
-    "imagenKey": "vinilo6"
+    "imagenKey": "vinilo10"
   }
 ]

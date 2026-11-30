@@ -1,7 +1,7 @@
 import { ImageSourcePropType } from 'react-native';
 
 export const IMAGENES_VINILOS: Record<string, ImageSourcePropType> = {
-    vinilo1: require('../../assets/images/vinilo1.jpg'),
+    vinilo1: require('../../assets/images/vinilo1.png'),
     vinilo2: require('../../assets/images/vinilo2.jpg'),
     vinilo3: require('../../assets/images/vinilo3.jpg'),
     vinilo4: require('../../assets/images/vinilo4.jpg'),
