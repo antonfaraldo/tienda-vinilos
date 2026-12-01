@@ -23,7 +23,7 @@ export const CarritoProvider: React.FC<{ children: ReactNode }> = ({ children })
   // Estado principal: un array de ItemCarrito que empieza vacío ([]).
   const [items, setItems] = useState<ItemCarrito[]>([]);
 
-  // 1. Función para añadir un vinilo desde la pantalla de Detalle
+  //  Función para añadir un vinilo desde la pantalla de Detalle
   const agregarAlCarrito = (vinilo: Vinilo) => {
     setItems((prevItems) => {
       // Comprobamos si ese vinilo (por su id) ya existe en el carrito
@@ -44,7 +44,7 @@ export const CarritoProvider: React.FC<{ children: ReactNode }> = ({ children })
     });
   };
 
-  // 2. Función para aumentar en +1 la cantidad de un producto desde la pantalla de Carrito
+  // Función para aumentar en +1 la cantidad de un producto desde la pantalla de Carrito
   const aumentarCantidad = (viniloId: string) => {
     setItems((prevItems) =>
       prevItems.map((item) =>
@@ -55,7 +55,7 @@ export const CarritoProvider: React.FC<{ children: ReactNode }> = ({ children })
     );
   };
 
-  // 3. Función para disminuir en -1 la cantidad de un producto desde la pantalla de Carrito
+  // Función para disminuir en -1 la cantidad de un producto desde la pantalla de Carrito
   const disminuirCantidad = (viniloId: string) => {
     setItems((prevItems) =>
       prevItems
@@ -69,7 +69,7 @@ export const CarritoProvider: React.FC<{ children: ReactNode }> = ({ children })
     );
   };
 
-  // 4. Función para eliminar una línea entera de producto (se llamará tras confirmar en Alert.alert)
+  // Función para eliminar una línea entera de producto (se llamará tras confirmar en Alert.alert)
   const eliminarDelCarrito = (viniloId: string) => {
     setItems((prevItems) => prevItems.filter((item) => item.vinilo.id !== viniloId));
   };
