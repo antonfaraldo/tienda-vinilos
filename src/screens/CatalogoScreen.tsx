@@ -300,7 +300,7 @@ textoLimpiar: {
   textoBtnPagina: {
     fontSize: 14,
     fontWeight: '600',
-    color: '#1C1C1E',
+    color: '#FFFFFF',
   },
   textoPagina: {
     fontSize: 14,
