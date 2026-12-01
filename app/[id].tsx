@@ -69,7 +69,6 @@ return (
             <Text style={styles.datoFicha}>• Año de lanzamiento: {vinilo.anho}</Text>
             <Text style={styles.datoFicha}>• Género: {vinilo.genero}</Text>
             <Text style={styles.datoFicha}>• Formato: {vinilo.formato}</Text>
-            <Text style={styles.datoFicha}>• Sello discográfico: {vinilo.sello}</Text>
          </View>
 
          <View style={styles.cajaDescripcion}>
