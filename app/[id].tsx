@@ -133,11 +133,12 @@ const styles = StyleSheet.create({
     fontSize: 13,
   },
   portadaGrande: {
-    width: '100%',
+    width: 280,
     height: 280,
+    alignSelf: 'center',
     borderRadius: 12,
     backgroundColor: '#E5E5EA',
-    resizeMode: 'contain',
+    resizeMode: 'cover',
     marginBottom: 16,
   },
   cabeceraDisco: {
