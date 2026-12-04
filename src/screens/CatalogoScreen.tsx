@@ -1,4 +1,5 @@
 import React, { useState} from 'react';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import {
     View,
     Text,
@@ -92,7 +93,10 @@ export const CatalogoScreen: React.FC<CatalogoScreenProps> = ({ onSeleccionarVin
     return (
         <View style={styles.contenedor}>
             <View style={styles.cabecera}>
-                <Text style={styles.tituloApp}>Vinilo Vibes</Text>
+                <View style={styles.contenedorLogo}>
+                    <MaterialCommunityIcons name="album" size={28} color="#007AFF" />
+                    <Text style={styles.tituloApp}>Vinilo Vibes</Text>
+                </View>
                 <TouchableOpacity style={styles.btnCarrito} onPress={onIrAlCarrito}>
                     <Text style={styles.textoBtnCarrito}>🛒 Carrito ({totalArticulos})</Text>
                 </TouchableOpacity>
@@ -307,4 +311,9 @@ textoLimpiar: {
     fontWeight: '600',
     color: '#1C1C1E',
   },
+  contenedorLogo: {
+  flexDirection: 'row',
+  alignItems: 'center',
+  gap: 8,
+},
 });
